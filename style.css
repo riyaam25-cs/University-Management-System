@@ -1,0 +1,102 @@
+.body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+.title{
+    text-align: left;
+    color: white;
+}
+nav{
+    background-color: #161a20;
+    color:white;
+    padding: 15px;
+    text-align: right;
+    height:90px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+nav a:hover{
+    color: violet; 
+}
+.container{
+    max-width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: palegoldenrod;
+    border-radius: 10px;
+    box-shadow: 0 0 10px;
+    text-align: center;
+    width: 500px;
+}
+.image{
+    width: 350px;
+    height: auto;
+    border-radius: 10px;
+    width: 75%;
+    height: auto;
+}
+.about{
+    max-width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+    font-size: large;
+}
+table{
+    margin-left: 25%;
+    width: 50%;
+    height: 150%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #2c3e50;
+    color: white;
+}
+.button{
+    background-color: #161a20;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+.button:hover{
+    background-color: #2c3e50;
+}
+.weight{
+    font-size: large;
+}
+.main{
+    max-width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #161a20;
+    color: white;
+    margin-top: 40px;
+}

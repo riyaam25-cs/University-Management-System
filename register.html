@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>University Management System</title>
+    <link rel="stylesheet" href="style.css">  
+    <link rel="icon" href="icon.png">
+</head>
+<body> 
+    <nav>
+        <h1 class="title">City Tech University</h1>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="course.html">Courses</a>
+        <a href="register.html">Register</a>
+</nav>
+<div class="container"> 
+    <h2>Student Registration Form</h2>
+    <fieldset>
+        <legend>Register for Courses</legend>
+    <form>
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email id" required><br><br>
+        <label type="password" for="password">Password:</label><br>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required><br>
+            <br>
+            <label type="radio" for="gender" >Gender:</label><br>
+            <input type="radio" name="gender" value="male" id="male" required><label for="male">Male</label>
+            <input type="radio" name="gender" value="female" id="female" required><label for="female">Female</label><br><br>
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required><br><br>
+        <label for="course">Select Course:</label>
+        <select id="course" name="course" required>
+            <option value="">--Select a Course--</option>
+            <option value="CS101">Computer Science</option>
+            <option value="ME201">Mechanical Engineering</option>
+            <option value="ENG301">English Literature</option>
+            <option value="BUS401">Business Administration</option>
+            <option value="ART501">Fine Arts</option>
+            <option value="ECE201">Electronics and Communication Engineering</option>
+            <option value="PHY101">Physics</option>
+            <option value="CHEM101">Chemistry</option>
+            <option value="MATH101">Mathematics</option>
+        </select><br><br>
+    <input type="submit" value="Register" class="button">
+    </form>
+    </fieldset>
+</div>
+<footer>
+    &copy;2026 City Tech University. All rights reserved.<br>
+    Contact<br>Privacy Policy<br>Terms of Service
+</footer>
+</body> 
